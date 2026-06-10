@@ -1,0 +1,209 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+    font-family:Arial, sans-serif;
+
+    background:#0f172a;
+
+    color:white;
+
+    overflow-x:hidden;
+}
+
+/* Parallax Sections */
+
+.parallax{
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    position:relative;
+
+    background-attachment:fixed;
+
+    background-position:center;
+
+    background-size:cover;
+
+    background-repeat:no-repeat;
+}
+
+/* Hero Background */
+
+.hero{
+    background-image:
+        linear-gradient(
+            rgba(15,23,42,0.6),
+            rgba(15,23,42,0.6)
+        ),
+        url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1600&auto=format&fit=crop");
+}
+
+/* Second Background */
+
+.second{
+    background-image:
+        linear-gradient(
+            rgba(15,23,42,0.6),
+            rgba(15,23,42,0.6)
+        ),
+        url("https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop");
+}
+
+/* Content */
+
+.content{
+    padding:20px;
+}
+
+/* Headings */
+
+.content h1{
+    font-size:70px;
+
+    margin-bottom:20px;
+}
+
+/* Paragraph */
+
+.content p{
+    font-size:22px;
+
+    line-height:1.7;
+
+    max-width:700px;
+}
+
+/* Normal Section */
+
+.normal-section{
+    min-height:100vh;
+
+    padding:100px 8%;
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:35px;
+
+    background:#111827;
+}
+
+/* Cards */
+
+.card{
+    width:320px;
+
+    padding:35px 25px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    text-align:center;
+
+    transition:0.4s;
+}
+
+/* Card Hover */
+
+.card:hover{
+    transform:
+        translateY(-10px)
+        scale(1.03);
+}
+
+/* Icons */
+
+.card i{
+    font-size:55px;
+
+    margin-bottom:20px;
+
+    color:#60a5fa;
+}
+
+/* Card Heading */
+
+.card h2{
+    font-size:30px;
+
+    margin-bottom:15px;
+}
+
+/* Card Paragraph */
+
+.card p{
+    color:#cbd5e1;
+
+    line-height:1.7;
+}
+
+/* Footer Section */
+
+.footer-section{
+    padding:100px 20px;
+
+    text-align:center;
+
+    background:#0f172a;
+}
+
+.footer-section h2{
+    font-size:45px;
+
+    margin-bottom:20px;
+}
+
+.footer-section p{
+    font-size:20px;
+
+    color:#cbd5e1;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .parallax{
+        background-attachment:scroll;
+    }
+
+    .content h1{
+        font-size:45px;
+    }
+
+    .content p{
+        font-size:18px;
+    }
+
+    .card{
+        width:100%;
+        max-width:350px;
+    }
+
+    .footer-section h2{
+        font-size:34px;
+    }
+}
